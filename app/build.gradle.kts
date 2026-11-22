@@ -10,13 +10,15 @@ plugins {
 android {
     namespace = "net.mm2d.widget.checker"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
         applicationId = "net.mm2d.widget.checker"
         minSdk = 28
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
     }
