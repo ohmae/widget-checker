@@ -9,14 +9,14 @@ kotlinxSerialization = "1.13.0"
 
 androidxCore = "1.20.0"
 androidxLifecycle = "2.11.1"
-androidxActivity = "1.13.0"
+androidxActivity = "1.13.1"
 androidxBrowser = "1.10.0"
 androidxComposeBom = "2026.12.00"
 androidxNavigation = "2.10.2"
 accompanist = "0.37.3"
 material = "1.14.0"
 
-ktlint = "1.8.0"
+ktlint = "2.0.0"
 
 [libraries]
 # classPath
@@ -43,7 +43,7 @@ accompanistDrawablePainter = { group = "com.google.accompanist", name = "accompa
 accompanistPermissions = { group = "com.google.accompanist", name = "accompanist-permissions", version.ref = "accompanist" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 
-ktlint = { group = "com.pinterest.ktlint", name = "ktlint-cli", version.ref = "ktlint" }
+ktlint = { group = "io.github.ktlint.core", name = "ktlint-cli", version.ref = "ktlint" }
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
